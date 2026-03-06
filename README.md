@@ -1,34 +1,14 @@
-Chat Application using Java
+JavaSocket Chat 💬
+A real-time multi-client chat application built with Core Java using Socket Programming and Multithreading. No external libraries — pure Java networking.
 
-Overview
-This project is a real-time chat application built using Core Java. It follows a client-server architecture where multiple clients can connect to a central server and exchange messages concurrently.
+📌 Overview
+JavaSocket Chat demonstrates core backend engineering concepts — a server listens for incoming TCP connections, spawns a dedicated thread per client (ClientHandler), and broadcasts every message to all connected clients in real time.
 
-Features
-- Multi-client support
-- Real-time message broadcasting
-- Client-server architecture
-- Multithreaded server
-- Console-based interface
+✨ Features
 
-Technologies Used
-- Java
-- Socket Programming
-- Multithreading
-- I/O Streams
-
-How It Works
-1. Server listens for incoming client connections.
-2. Each client is handled using a separate thread.
-3. Messages sent by one client are broadcast to all connected clients.
-
-How to Run
-1. Compile the project:
-javac src/server/.java src/client/.java src/Main.java
-2. Start the server:
-3. Run multiple clients in separate terminals.
-
-Future Enhancements
-- GUI using JavaFX
-- User authentication
-- Message persistence
-- End-to-end encryption
+⚡ Multi-client support — multiple users can chat simultaneously
+📡 Real-time broadcasting — messages are relayed to all connected clients instantly
+🧵 Multithreaded server — each client gets its own handler thread
+🔌 Clean client-server separation — only needs an IP and port to connect
+🖥️ Console-based — lightweight, no GUI dependencies
+🔒 Graceful disconnection — server detects and removes disconnected clients
